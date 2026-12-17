@@ -1,13 +1,13 @@
 ---
 name: document-craft
-description: 编写和维护项目或课程 README、中文学习笔记、代码练习讲解和技术排查复盘。适用于重排目录与大纲、补充案例、核对代码链接、优化 Markdown 或 Notion 排版，以及审核后发布到 Notion。
+description: 编写和维护项目或课程 README、中文学习笔记、代码练习讲解、技术复盘、探索实录、实验报告、工程经验、面试案例和文档风格改写。适用于重排目录与大纲、补充案例、核对代码链接、优化 Markdown 或 Notion 排版，以及审核后发布到 Notion。
 ---
 
 # 技术笔记工作流
 
 让初学者能循序渐进地读懂主线，也让复习者能找到完整、准确的依据。先呈现关键问题和判断，再用分层与按需折叠保留原理、案例和验证方法，让读者决定读多深。
 
-先判断任务类型（README、学习笔记或技术复盘）、改动范围和目标载体。已有文档以当前版本为准。用户指定局部改动时，从相关阶段进入并保留其余内容；用户只要预案时，给预案。向 Notion 写入前取得用户对待发布内容的明确批准。
+先判断任务类型、改动范围和目标载体。已有文档以当前版本为准。用户指定局部改动时，从相关阶段进入并保留其余内容；用户只要预案时，给预案。向 Notion 写入前取得用户对待发布内容的明确批准。
 
 工程内已有的源码和资料优先用相对路径连接，运行页面和外部资料用网址。验收跳转时以读者实际使用的入口为准。
 
@@ -18,6 +18,14 @@ description: 编写和维护项目或课程 README、中文学习笔记、代码
 - [项目与课程 README](references/scenarios/readme.md) 关注使用入口、可复制命令、效果验证和日常维护。
 - [学习笔记](references/scenarios/learning-note.md) 关注理解、练习与自查。
 - [技术复盘](references/scenarios/technical-review.md) 关注问题复现、原因证据与回归验证。
+
+- [技术探索实录](references/scenarios/exploration.md) 适用于用目标和未解问题串联多轮试错。
+- [实验与数据分析](references/scenarios/experiment-report.md) 适用于比较多组结果、区分计时口径。
+- [工程经验与方法沉淀](references/scenarios/engineering-practice.md) 适用于从具体经历提炼可迁移做法。
+- [面试案例](references/scenarios/interview-case.md) 适用于把已有经历改成能口述的项目故事。
+- [文档延展与风格转换](references/scenarios/content-extension.md) 适用于同一事实面向不同读者、载体或篇幅改写。
+
+仅做代码修复或普通问答时无需启动文档流程。案例只示范写法，不把示例数字当作当前项目事实。
 
 ## 载体
 
