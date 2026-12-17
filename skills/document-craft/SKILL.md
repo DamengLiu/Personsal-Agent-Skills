@@ -15,9 +15,13 @@ description: 编写和维护项目或课程 README、中文学习笔记、代码
 
 根据当前任务读取对应规范。局部修改只处理指定部分。
 
-- [项目与课程 README](references/conventions/readme.md) 关注使用入口、可复制命令、效果验证和日常维护。
-- [学习笔记](references/conventions/learning-note.md) 关注理解、练习与自查。
-- [技术复盘](references/conventions/technical-review.md) 关注问题复现、原因证据与回归验证。
+- [项目与课程 README](references/scenarios/readme.md) 关注使用入口、可复制命令、效果验证和日常维护。
+- [学习笔记](references/scenarios/learning-note.md) 关注理解、练习与自查。
+- [技术复盘](references/scenarios/technical-review.md) 关注问题复现、原因证据与回归验证。
+
+## 载体
+
+按需查看 [Markdown 与本地阅读器](references/formats/markdown.md) 或 [Notion 排版与发布](references/formats/notion.md)。
 
 ## 按工作阶段查阅流程
 
